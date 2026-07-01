@@ -1,0 +1,222 @@
+canonical_identifier: bkk:krp/KR6s0078/v1
+canonical_location: https://kanripo.org/bkk/KR6s0078/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 摩尼教下部讚
+  identifiers:
+    alt_id:
+    - T54n2140
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T54/T54n2140.xml
+    old_id: T54n2140
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0078_000.yaml, hash: 'sha256:a7afa62aeb498dd15625da767067fecadbf1424033c437b9ee63d4380fabb804'}
+  - {seq: 1, filename: KR6s0078_001.yaml, hash: 'sha256:8f693760692cc6ae25acfc94458760273ee88376fa111a96cd255ed51d6ace40'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6s0078_001.markers.yaml, hash: 'sha256:1cfb46ee617f722da088d22c68191f6731666b2515a58a644634cd9196d88904'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 10907
+  label: 摩尼教下部讚
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-1
+    span:
+    - body
+    - 1142
+    - 1142
+  label: 讚夷數文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-2
+    span:
+    - body
+    - 2174
+    - 2174
+  label: 歎無常文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-3
+    span:
+    - body
+    - 3199
+    - 3199
+  label: 普啟讚文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-4
+    span:
+    - body
+    - 4250
+    - 4250
+  label: 稱讚忙儞具智王
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-5
+    span:
+    - body
+    - 4359
+    - 4359
+  label: 一者明尊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-6
+    span:
+    - body
+    - 4437
+    - 4437
+  label: 收食單偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-7
+    span:
+    - body
+    - 4445
+    - 4445
+  label: 1 第一疊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-8
+    span:
+    - body
+    - 4558
+    - 4558
+  label: 2 第二疊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-9
+    span:
+    - body
+    - 4621
+    - 4621
+  label: 初聲讚文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-10
+    span:
+    - body
+    - 4850
+    - 4850
+  label: 歎諸護法明使文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-11
+    span:
+    - body
+    - 4868
+    - 4868
+  label: 1 第一疊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-12
+    span:
+    - body
+    - 5204
+    - 5204
+  label: 2 第二疊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-13
+    span:
+    - body
+    - 5524
+    - 5524
+  label: 3 第三疊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-14
+    span:
+    - body
+    - 5869
+    - 5869
+  label: 歎無上明尊偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-15
+    span:
+    - body
+    - 6216
+    - 6216
+  label: 歎五明文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-16
+    span:
+    - body
+    - 6227
+    - 6227
+  label: 1 第一疊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-17
+    span:
+    - body
+    - 6563
+    - 6563
+  label: 2 第二疊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0078_T_001-mulu-18
+    span:
+    - body
+    - 6906
+    - 6906
+  label: 歎明界文
+  type: mulu
+  level: 1
+hash: sha256:71ce86bc746a8025ec4c4ed0af8ceb0e6865b0419f30cd6c294a9eac3f777b26
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
