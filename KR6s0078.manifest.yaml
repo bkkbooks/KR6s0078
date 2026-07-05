@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0078_000.yaml, hash: 'sha256:a7afa62aeb498dd15625da767067fecadbf1424033c437b9ee63d4380fabb804'}
-  - {seq: 1, filename: KR6s0078_001.yaml, hash: 'sha256:8f693760692cc6ae25acfc94458760273ee88376fa111a96cd255ed51d6ace40'}
+  - {seq: 1, filename: KR6s0078_001.yaml, hash: 'sha256:029fadca8ddd03b66c651fdc4124eee1c9b3fb6a2489ae83da0c379a8831f76d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0078_001.markers.yaml, hash: 'sha256:1cfb46ee617f722da088d22c68191f6731666b2515a58a644634cd9196d88904'}
+  - {seq: 0, role: markers, filename: assets/KR6s0078_000.markers.yaml, hash: 'sha256:67d59892fe43653f1e09ed9469ef0395f3139a46ad579b37e0cc9be2a1fb7503'}
+  - {seq: 1, role: markers, filename: assets/KR6s0078_001.markers.yaml, hash: 'sha256:2b82405407040c9e4c1f73fa351d9e8e5df204a945118dffb9abc7520c9efaf8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -216,7 +217,4 @@ table_of_contents:
   label: 歎明界文
   type: mulu
   level: 1
-hash: sha256:71ce86bc746a8025ec4c4ed0af8ceb0e6865b0419f30cd6c294a9eac3f777b26
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5461ae0762abdd1abd5f651497886c4fc6b6721d0d6b141fcf5d0e20c3b0d3b5
