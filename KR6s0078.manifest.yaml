@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6s0078/v1
 canonical_location: https://kanripo.org/bkk/KR6s0078/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 摩尼教下部讚
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0078_000.yaml, hash: 'sha256:a7afa62aeb498dd15625da767067fecadbf1424033c437b9ee63d4380fabb804'}
-  - {seq: 1, filename: KR6s0078_001.yaml, hash: 'sha256:029fadca8ddd03b66c651fdc4124eee1c9b3fb6a2489ae83da0c379a8831f76d'}
+  - {seq: 1, filename: KR6s0078_001.yaml, hash: 'sha256:32d320c948665d4a1e66816dac95356653bd9c36917b1de43eaf6b56ff20a97a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6s0078_000.markers.yaml, hash: 'sha256:67d59892fe43653f1e09ed9469ef0395f3139a46ad579b37e0cc9be2a1fb7503'}
-  - {seq: 1, role: markers, filename: assets/KR6s0078_001.markers.yaml, hash: 'sha256:2b82405407040c9e4c1f73fa351d9e8e5df204a945118dffb9abc7520c9efaf8'}
+  - {seq: 1, role: markers, filename: assets/KR6s0078_001.markers.yaml, hash: 'sha256:fb8fc5036b9ca79b60f6430ae2ebae94b9e2b8af15b147c931ef2716d69e81f5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -217,4 +217,7 @@ table_of_contents:
   label: 歎明界文
   type: mulu
   level: 1
-hash: sha256:5461ae0762abdd1abd5f651497886c4fc6b6721d0d6b141fcf5d0e20c3b0d3b5
+hash: sha256:758fcee55f9ebde420ec41a5676a241a2490ab186208c439a18e8fde46dc1a10
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
